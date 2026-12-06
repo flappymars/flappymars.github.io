@@ -1,0 +1,70 @@
+<!doctype html>
+<!--
+  La pagina di supporto di flappymars.com (https://flappymars.com/support),
+  fatta il 6 dicembre 2026 per l'uscita su iPhone: Apple chiede un indirizzo
+  di supporto che porti a un modo facile per contattarci (regola 1.5).
+  Guido, 1938 «a»: pagina nuova con l'email flappymars@gmail.com, caricata
+  insieme alle parti iPhone della pagina della privacy.
+
+  - Stesso aspetto della pagina iniziale (docs/sito/index.html): fondo,
+    colori e carattere del gioco, titolo come immagine.
+  - Solo l'email, nessun indirizzo e nessun telefono: Guido e' «non
+    commerciante» su Apple e su Google Play (1941, 06/12/2026).
+  - Il titolo riporta alla pagina iniziale; in fondo il collegamento alla
+    pagina della privacy, come nella pagina iniziale.
+-->
+
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flappy Mars Support</title>
+<meta name="description" content="Questions, problems or ideas about Flappy Mars? Write to flappymars@gmail.com.">
+<link rel="icon" href="/favicon.ico">
+<style>
+  /* Gli stessi colori della pagina iniziale: il fondo e' la tinta della
+     schermata di avvio del gioco, le scritte quelle della pagina CREDITS. */
+  html, body { background: #280e34; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    color: #f8d8a8;
+    font-family: "Trebuchet MS", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    text-align: center;
+  }
+  main {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: calc(5vh - min(9px, (100vw - 32px) * 3 / 178)) 16px 48px;
+  }
+  h1 { margin: 0; line-height: 0; }
+  h1 a { display: inline-block; }
+  h1 img {
+    width: 534px; /* il titolo del gioco, 178 x 48, ingrandito 3 volte */
+    max-width: 100%;
+    height: auto;
+    image-rendering: pixelated;
+  }
+  h2 { margin: 36px 0 0; font-size: 30px; font-weight: bold; }
+  p { margin: 0; font-size: 22px; line-height: 1.4; }
+  .frase { margin-top: 24px; }
+  .email { margin-top: 20px; font-size: 26px; overflow-wrap: anywhere; }
+  .email a { color: #f8d8a8; }
+  footer { margin-top: 100px; }
+  footer a { color: #d9b98f; font-size: 18px; }
+</style>
+</head>
+<body>
+<main>
+  <h1><a href="/"><img src="/immagini/titolo.png" alt="FLAPPY MARS" width="178" height="48"></a></h1>
+
+  <h2>Support</h2>
+  <p class="frase">Questions, problems or ideas about Flappy Mars? Write to us:</p>
+  <p class="email"><a href="mailto:flappymars@gmail.com">flappymars@gmail.com</a></p>
+
+  <footer>
+    <a href="https://flappymars.com/privacy">Privacy Policy</a>
+  </footer>
+</main>
+</body>
+</html>
