@@ -50,6 +50,8 @@
   .video { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
   .video img { width: 160px; height: auto; border: 1px solid #5a3366; }
   .video div { min-width: 0; flex: 1 1 260px; }
+  .video + .video { margin-top: 28px; }
+  .video.largo img { width: 320px; max-width: 100%; }
   footer { margin-top: 100px; text-align: center; }
   footer a { color: #d9b98f; font-size: 18px; }
   footer a + a { margin-left: 32px; }
@@ -109,10 +111,17 @@
 
   <h2>VIDEO</h2>
   <div class="video">
-    <a href="https://www.youtube.com/watch?v=bgshDMW6a8w"><img src="immagini/copertina-video.jpg" alt="Flappy Mars video"></a>
+    <a href="https://www.youtube.com/watch?v=bgshDMW6a8w"><img src="immagini/copertina-video.jpg" alt="Flappy Mars vertical trailer"></a>
     <div>
-      <p>The trailer of Flappy Mars on YouTube, vertical:</p>
+      <p>The trailer of Flappy Mars on YouTube, vertical, for phones and social media:</p>
       <p><a href="https://www.youtube.com/watch?v=bgshDMW6a8w">youtube.com/watch?v=bgshDMW6a8w</a></p>
+    </div>
+  </div>
+  <div class="video largo">
+    <a href="https://www.youtube.com/watch?v=zet0Lzcy4ns"><img src="immagini/copertina-video-landscape.jpg" alt="Flappy Mars landscape trailer"></a>
+    <div>
+      <p>The same trailer in landscape, 1920 x 1080, for articles:</p>
+      <p><a href="https://www.youtube.com/watch?v=zet0Lzcy4ns">youtube.com/watch?v=zet0Lzcy4ns</a></p>
     </div>
   </div>
 
